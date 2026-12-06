@@ -1,0 +1,1 @@
+{"description":"make.fun entry: your cat's name and why it's called that, in one line","engines":{"node":">=22"},"license":"MIT","name":"cat-name-one-line-01","scripts":{"start":"node main.ts"},"type":"module","version":"1.0.0"}
